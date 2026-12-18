@@ -895,6 +895,13 @@ function wrapLine(str, maxW, font) {
   const lines = [];
   let i = 0;
   const widthOf = (s) => measureCtx.measureText(s).width;
+  // 金額和句尾標點在下一行放得下，就一起排。窄於金額本身時仍照原本的字寬分行。
+  const amounts = [];
+  for (const match of str.matchAll(/[零〇一二三四五六七八九十百千萬億兩0-9０-９]+元/g)) {
+    let end = match.index + match[0].length;
+    while (NO_START.has(str[end])) end++;
+    if (widthOf(str.slice(match.index, end)) <= maxW) amounts.push({ start:match.index, end });
+  }
   while (i < str.length) {
     let lo = 1, hi = str.length - i, fit = 1;
     while (lo <= hi) {
@@ -933,6 +940,11 @@ function wrapLine(str, maxW, font) {
         // else push 1–2 chars down so next line isn't a single orphan mid-clause if possible
         // (CJK has no spaces; prefer not ending with a single leftover like 「跳」alone when 「跳舞…」fits next)
       }
+    }
+    const amount = amounts.find(a => i < a.start && a.start < i + n && i + n < a.end);
+    if (amount) {
+      n = amount.start - i;
+      if (n > 1 && NO_END.has(str[i + n - 1])) n--;
     }
     // Safety: never emit empty
     n = Math.max(1, Math.min(n, str.length - i));
