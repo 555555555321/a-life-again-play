@@ -1,0 +1,35 @@
+〈第一天，晴〉樂團版　《再活一次》主選單配樂
+樂器取樣與製作署名
+
+鋼琴使用 Alexander Holm 的 Salamander Grand Piano V3，kinwie 整理 FLAC 版本，Markus Fiedler 製作調音表。依 CC BY 3.0 使用。已調音、轉換取樣率、剪輯、調整力度及混音。
+https://sfzinstruments.github.io/pianos/salamander/
+https://creativecommons.org/licenses/by/3.0/
+
+大鼓和小鼓使用 Lars Muldjord 錄製的 DrumGizmo MuldjordKit v1.0。kinwie 編製 SFZ 並轉為 FLAC。採用 CC BY 4.0。已混合近距離、上方與環境麥克風錄音，並剪輯、移調和調整動態。
+https://github.com/sfzinstruments/DrumGizmo.MuldjordKit
+https://creativecommons.org/licenses/by/4.0/
+
+銅鈸和通鼓使用 DrumGizmo DRSKit v1.0。Lars Muldjord 與 Bent Bisballe Nyeng 製作，Jes Eiler（DRSDrums）提供套鼓，kinwie 編製 SFZ 並轉為 FLAC。依 CC BY 4.0 使用。已選樣、混合多支麥克風、移調並調整音量，轉為立體聲。
+https://github.com/sfzinstruments/DrumGizmo.DRSKit
+https://creativecommons.org/licenses/by/4.0/
+
+電吉他使用 FreePats Electric Guitar FSBS Direct 和 Karoryfer Samples 的 Emilyguitar。電貝斯使用 Karoryfer Samples 的 Black And Blue Basses。三套音源均為 CC0。已調整音高、力度與演奏法並混音。
+https://github.com/freepats/electric-guitar-FSBS-direct
+https://github.com/sfzinstruments/karoryfer.emilyguitar
+https://shop.karoryfer.com/pages/free-black-and-blue-basses
+https://shop.karoryfer.com/pages/free-samples
+
+電吉他箱體響應由 jesterdyne（BG412S）及 tosha73（Brown Cab）錄製。兩者均為 CC0 1.0，已重取樣、剪輯並用於捲積混音。
+https://freesound.org/people/jesterdyne/sounds/618897/
+https://freesound.org/people/tosha73/sounds/507167/
+
+Genesis 6 Studio – Live Room 由 www.openairlib.net（AudioLab, University of York）提供，採用 CC BY 4.0。Gleokit 將 B-format 音訊解碼為立體聲、調整音量並修剪，本曲另重取樣至 44.1 kHz、剪輯並用於捲積混音。
+https://www.openair.hosted.york.ac.uk/?page_id=483
+https://gleokit.com/ir
+https://creativecommons.org/licenses/by/4.0/
+
+弦樂使用 Versilian Studios 的 VS Chamber Orchestra 2 Community Edition。Sam Gossner 與 Simon Dalzell 錄音，Elan Hickler / Soundemote 剪輯。CC0。已選樣、移調並混音。
+https://versilian-studios.com/vsco-community/
+https://creativecommons.org/publicdomain/zero/1.0/
+
+上述授權適用於各自的取樣素材。旋律、和聲、節奏與像素合成音為本曲編寫。

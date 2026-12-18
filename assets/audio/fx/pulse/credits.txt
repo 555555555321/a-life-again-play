@@ -1,0 +1,16 @@
+《再活一次》　節奏挑戰與手鼓
+
+此批短音使用自行合成、錄音選段或兩者疊合。處理包括剪輯、移調、等化、調整包絡、混音及轉為單聲道 WAV。未使用任何人聲或現成裝置提示旋律。
+
+外部錄音為 Freesound 上標示 CC0 1.0 的素材。下列保留錄音者與來源，供追溯。
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Djembe Slap.wav ／ PanPiper5
+https://freesound.org/people/PanPiper5/sounds/659910/
+使用於 tap.wav
+
+Djembe Bass.wav ／ PanPiper5
+https://freesound.org/people/PanPiper5/sounds/659911/
+使用於 palm.wav
+
+全合成音效　turn.wav、speed.wav、double.wav、phrase.wav

@@ -1,0 +1,80 @@
+《再活一次》　回家與室內互動
+
+此批短音使用自行合成、錄音選段或兩者疊合。處理包括剪輯、移調、等化、調整包絡、混音及轉為單聲道 WAV。未使用任何人聲或現成裝置提示旋律。
+
+外部錄音為 Freesound 上標示 CC0 1.0 的素材。下列保留錄音者與來源，供追溯。
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Unlocking Door with Key.wav ／ baidonovan
+https://freesound.org/people/baidonovan/sounds/187341/
+使用於 latch.wav
+
+FootstepsOnWoodenStairs.wav ／ Sclolex
+https://freesound.org/people/Sclolex/sounds/210573/
+使用於 stair-a.wav、stair-b.wav
+
+Julian's Door - open and close with latch.wav ／ SpliceSound
+https://freesound.org/people/SpliceSound/sounds/218323/
+使用於 door.wav
+
+Shuffling Dominos ／ RobertWulfman
+https://freesound.org/people/RobertWulfman/sounds/220839/
+使用於 tile.wav
+
+Small_Splashes.wav ／ N-RAZM
+https://freesound.org/people/N-RAZM/sounds/390391/
+使用於 splash.wav
+
+Pool_Table_Ball_Hit_Sink.WAV ／ AmberdeMeillon
+https://freesound.org/people/AmberdeMeillon/sounds/443066/
+使用於 pocket.wav
+
+Pool_Table_Ball_Hit.WAV ／ AmberdeMeillon
+https://freesound.org/people/AmberdeMeillon/sounds/443067/
+使用於 cue.wav、ball.wav
+
+Unlock the door (2) ／ Breviceps
+https://freesound.org/people/Breviceps/sounds/458406/
+使用於 latch.wav
+
+Digital Radio Rack Unit Power Button 1_1 ／ Joao_Janz
+https://freesound.org/people/Joao_Janz/sounds/477618/
+使用於 dial.wav
+
+billiard ball clack ／ Za-Games
+https://freesound.org/people/Za-Games/sounds/539854/
+使用於 ball.wav
+
+Latch - door - open - metal - keys - squeak - 2.wav ／ ValentinPetiteau
+https://freesound.org/people/ValentinPetiteau/sounds/564389/
+使用於 door.wav
+
+Press radio knob.wav ／ greatsoundstube
+https://freesound.org/people/greatsoundstube/sounds/629301/
+使用於 dial.wav
+
+camera 35mm SLR Minolta XE-7 single shot and advance film shutter clicks.flac ／ kyles
+https://freesound.org/people/kyles/sounds/637341/
+使用於 photo.wav
+
+Footsteps down stairs ／ msimmonsvoice
+https://freesound.org/people/msimmonsvoice/sounds/719623/
+使用於 stair-a.wav、stair-b.wav
+
+Canon A-1 Shutter and Film Advance ／ lisaisanut
+https://freesound.org/people/lisaisanut/sounds/734819/
+使用於 photo.wav
+
+Small Water Splash ／ qubodup
+https://freesound.org/people/qubodup/sounds/737233/
+使用於 splash.wav
+
+Domino_sfx_moveTile ／ poenia
+https://freesound.org/people/poenia/sounds/745028/
+使用於 tile.wav
+
+全合成音效　lift.wav
+
+《再活一次》　家人的敲桌暗號
+
+wood-low.wav、wood-high.wav 為本遊戲原創合成音效。同一組木桌共鳴模態分別由掌根和指節的壓力脈衝激發，再加入自行合成的接觸細節和近距離短反射。未使用外部錄音、樂器音源或人聲，無第三方聲音署名項目。

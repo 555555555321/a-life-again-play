@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="zh-Hant">
 <head>
-  <meta name="ala-build-commit" content="f5bee4c778905c7c5e84d68c02faef5dfdf74eb0">
-  <meta name="ala-build-date" content="2026-12-16T01:47:14.077Z"><meta name="ala-legacy" content="off">
+  <meta name="ala-build-commit" content="46a3019da968e224102f3fc94a3605245a6fcf9a">
+  <meta name="ala-build-date" content="2026-12-18T00:17:37.629Z"><meta name="ala-legacy" content="off">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="release-version" content="r13-mobile-20261107-ui-r2">
@@ -27,19 +27,76 @@
     .boot-loading::before { background: linear-gradient(currentColor 0 0) 0 4px / 8px 8px no-repeat, linear-gradient(currentColor 0 0) 16px 4px / 8px 8px no-repeat, linear-gradient(currentColor 0 0) 32px 4px / 8px 8px no-repeat; animation: boot-hop 1.2s steps(1, end) infinite; }
     @keyframes boot-hop { 0% { background-position: 0 0, 16px 4px, 32px 4px; } 25% { background-position: 0 4px, 16px 0, 32px 4px; } 50% { background-position: 0 4px, 16px 4px, 32px 0; } 75%, 100% { background-position: 0 4px, 16px 4px, 32px 4px; } }
     @media (prefers-reduced-motion: reduce) { .boot-loading::before { animation: none; } }
-    #startup-help { position: fixed; inset: auto 0 7vh; margin: 0; padding: 0 16px; text-align: center; font-size: 14px; color: var(--muted); }
-    #startup-help a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; color: var(--accent); text-underline-offset: .2em; }
-    .startup-error { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 24px; text-align: center; }
+    #app:has(+ #startup-help), .startup-error {
+      --muted: #325955;
+      background: radial-gradient(ellipse at 50% 37%, #fffef6, #fff8e9 65%, #f6e8ce);
+    }
+    .arrival-seal {
+      position: fixed; bottom: calc(50% + 59px); left: 50%; transform: translateX(-50%);
+      display: grid; justify-items: center; width: 100%; pointer-events: none; user-select: none;
+      color: #164440; font: 700 clamp(23px, 3.9vh, 37px)/1.35 "Noto Serif TC", "Songti TC", serif;
+    }
+    .arrival-seal svg { width: min(74vw, 348px); height: min(25vh, 172px); }
+    .arrival-seal span { margin: 10px 0 0 .21em; letter-spacing: .21em; }
+    .arrival-seal span::before, .arrival-seal span::after { content: "✦"; color: #bd8a42; font-size: .38em; vertical-align: .48em; margin-inline: 1em; }
+    #startup-help { position: fixed; inset: auto 0 max(5vh, env(safe-area-inset-bottom)); margin: 0; padding: 0 12px; text-align: center; font-size: 14px; color: #65584b; }
+    #startup-help a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 10px; color: #174f49; text-underline-offset: .24em; }
+    .startup-error { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 24px; text-align: center; color:#164440; }
     .startup-error h1 { margin: 0; font-size: 1.5rem; }
-    .startup-error p { margin: 8px 0 24px; color: var(--muted); }
-    .startup-error a { background: var(--ink); color: var(--paper); padding: 11px 28px; border-radius: 6px; text-decoration: none; }
+    .startup-error p { margin: 8px 0 24px; color: #665746; }
+    .startup-error a { background: #164b44; color: #fffbe8; padding: 11px 32px; border-radius: 10px; box-shadow: inset 0 0 0 3px #164b44, inset 0 0 0 4px #e6c37e; text-decoration: none; }
+    .startup-error .arrival-seal { position: static; transform: none; margin-bottom: 28px; }
+    .startup-error .arrival-seal span { display: none; }
+    @media (max-height: 460px) {
+      .arrival-seal { bottom: calc(50% + 46px); }
+      .arrival-seal svg { height: 22vh; }
+      .arrival-seal span { display: none; }
+      .startup-error .arrival-seal { margin-bottom: 12px; }
+      #startup-help { bottom: 6px; }
+    }
+    @media (max-height: 230px) { .arrival-seal { display: none; } }
   </style>
   <link rel="stylesheet" href="./assets/fonts/fonts.css">
-  <link rel="stylesheet" href="./round1.css?v=f5bee4c778905c7c5e84d68c02faef5dfdf74eb0">
+  <link rel="stylesheet" href="./round1.css?v=46a3019da968e224102f3fc94a3605245a6fcf9a">
 </head>
 <body>
   <div id="app"><p class="boot-loading">正在讀取人生……</p></div>
-  <p id="startup-help"><noscript>請先啟用 JavaScript。<br></noscript>若長時間沒有反應，請檢查網路。<a href="">重新載入</a></p>
-  <script type="module" src="./round1.js?v=f5bee4c778905c7c5e84d68c02faef5dfdf74eb0"></script>
+  <p id="startup-help">
+    <span class="arrival-seal" aria-hidden="true">
+      <svg viewBox="0 0 360 178" width="322" height="159" fill="none" focusable="false">
+        <defs>
+          <linearGradient id="arrival-sky" x2="0" y2="1"><stop stop-color="#a4cdd0"/><stop offset=".72" stop-color="#ffedba"/><stop offset="1" stop-color="#eaaa65"/></linearGradient>
+          <linearGradient id="arrival-rice" x2="0" y2="1"><stop stop-color="#ffe596"/><stop offset="1" stop-color="#c58638"/></linearGradient>
+        </defs>
+        <path d="M83 105a97 97 0 0 1 194 0" fill="url(#arrival-sky)"/>
+        <path d="M78 98a102 102 0 0 1 204 0M74 80h-7m222 0h-7" stroke="#c89752" stroke-width="1.3"/>
+        <circle cx="186" cy="66" r="34" fill="#ffdea2"/>
+        <circle cx="186" cy="66" r="27" fill="#fff9d9"/>
+        <path d="M87 39h81m-71-5h38m58 22h106m-40-5h17M84 66h43" stroke="#fff9e9" stroke-width="3" stroke-linecap="round"/>
+        <path d="M108 47q-5-7-13-6 8-3 14 2 3-7 14-6-8 1-12 10zm24-26q8-4 14 2 5-8 13-8-8 4-12 13-5-7-15-7zm86 13q5-2 10 0 3-5 9-5-6 3-8 9-5-4-11-4z" fill="#376366"/>
+        <path d="M58 93l54-32 29 15 14-6 32 16 40-23 12 5 18-12 40 39z" fill="#98b9ac"/>
+        <path d="M51 90l35-11 22-10 28 10 18 1 30 13 49-18 36-13 44 32z" fill="#508589"/>
+        <path d="M59 85q45-13 87 3l33 6 38-9q42-14 77 1l20 21H45z" fill="#2e625c"/>
+        <g fill="#1a4946">
+          <path d="M79 89l3-8h-2l6-11h-2l7-15 5 14h-2l6 13h-2l4 9zm173 4l4-10h-2l6-16 7 16h-2l4 10zm-12 0 6-18 5 18z"/>
+          <path d="M119 90V76l13-12 22 11v17z"/><path d="M111 77l20-14h18l12 14z" fill="#b65131"/>
+          <path d="M116 78l15-11 11 11v13h-26z" fill="#ffe2a1"/><path d="M121 90V79h7v11zm11-10h6v6h-6z"/><path d="M145 79h7v5h-7z" fill="#ebbf65"/>
+        </g>
+        <path d="M45 91Q93 80 150 92l31 8 48-11 66 1 30 20v25H42z" fill="#f1c76e"/>
+        <path d="M65 93h101m35-1h91M55 99l85-2 28 3m25 3 24-5 62-1m-174 7h154" stroke="#fef5be" stroke-width="3"/>
+        <path d="M25 96Q105 87 180 122Q234 90 335 96l-8 41c-65 1-106 4-147 28-51-23-89-26-148-28z" fill="#174d49" stroke="#143e3e" stroke-linejoin="round" stroke-width="3"/>
+        <path d="M34 92q81-7 146 26 72-35 146-26l-9 37q-73 0-137 30-69-30-137-30z" fill="#fff1c7" stroke="#bb8b49" stroke-width="2"/>
+        <path d="M39 94q55-13 141 15 81-29 140-15l-9 25c-44 1-93 12-131 34-44-22-92-34-130-34z" fill="url(#arrival-rice)"/>
+        <path d="M42 98q51-11 131 14m-127-4q60-9 123 10m-110-2q59-1 103 8m31-12q63-23 121-16m-111 20q49-15 105-13m-87 16q40-10 75-9" stroke="#fff3b1" stroke-width="2.6"/>
+        <path d="M44 103q55-9 127 12m-121-3q80-4 120 11m26-6q71-22 115-17m-107 24q45-17 100-16" stroke="#78894c" stroke-width="2.5"/>
+        <path d="M171 100c40 9-10 17 4 24s33 7 16 23l-11 6-13-6c43-12-19-12-4-26 7-6 37-11 8-21z" fill="#fff8dd"/>
+        <path d="M58 127q73 2 110 22m36-5q43-21 111-21" stroke="#b7813f" stroke-width="1.5"/>
+        <path d="M226 139l15-4-1 35-7-7-8 11z" fill="#b54e32"/>
+        <path d="M14 102l2 6 6 2-6 1-2 7-2-7-6-1 6-2zm335-24 3 10 9 2-9 2-3 10-2-10-9-2 9-2zM32 59l1 7 7 2-7 1-1 7-2-7-7-1 7-2z" fill="#c8913b"/>
+      </svg>
+      <span>再活一次</span>
+    </span>
+    <noscript>請先啟用 JavaScript。<br></noscript>若長時間沒有反應，請檢查網路。<a href="">重新載入</a></p>
+  <script type="module" src="./round1.js?v=46a3019da968e224102f3fc94a3605245a6fcf9a"></script>
 </body>
 </html>

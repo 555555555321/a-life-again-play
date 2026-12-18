@@ -1,0 +1,28 @@
+《再活一次》　手機與生活
+
+此批短音使用自行合成、錄音選段或兩者疊合。處理包括剪輯、移調、等化、調整包絡、混音及轉為單聲道 WAV。未使用任何人聲或現成裝置提示旋律。
+
+外部錄音為 Freesound 上標示 CC0 1.0 的素材。下列保留錄音者與來源，供追溯。
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Old TV-Radio Switch.wav ／ Kane53126
+https://freesound.org/people/Kane53126/sounds/257948/
+使用於 trade.wav
+
+Keys_pickup_5.wav ／ cribbler
+https://freesound.org/people/cribbler/sounds/440439/
+使用於 keys.wav
+
+Unlock the door (2) ／ Breviceps
+https://freesound.org/people/Breviceps/sounds/458406/
+使用於 keys.wav
+
+Digital Radio Rack Unit Power Button 1_1 ／ Joao_Janz
+https://freesound.org/people/Joao_Janz/sounds/477618/
+使用於 trade.wav
+
+Press radio knob.wav ／ greatsoundstube
+https://freesound.org/people/greatsoundstube/sounds/629301/
+使用於 phone.wav、trade.wav
+
+全合成音效　inbox.wav、send.wav
