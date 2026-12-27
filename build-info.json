@@ -1,10 +1,10 @@
 {
   "name": "A Life Again full play",
-  "commit": "337fd19a1efd837fd39b0e4c1f459bb98c4d0240",
-  "builtAt": "2026-12-26T13:04:15.363Z",
+  "commit": "0cb45c45fd8d8a61460787f971b9f4ca2fcf34d5",
+  "builtAt": "2026-12-27T12:12:24.595Z",
   "phoneB": {
     "path": "phone-b/",
-    "commit": "8326f1ac43e3437b2869c173105f658d1c9ca40a"
+    "commit": "2821263282b31dc7998d51b47c8741b4d5b99238"
   },
   "minified": true,
   "sourceMaps": false
